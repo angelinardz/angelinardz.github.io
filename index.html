@@ -1,200 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Angelina Rodriguez — Portfolio</title>
-  <meta name="description" content="Portfolio of Angelina Rodriguez, Computer Science student at The University of Texas at Austin. Interested in cybersecurity, product management, and software engineering." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Angelina Rodriguez | Computer Science at UT Austin</title><meta name="description" content="Explore Angelina Rodriguez’s work in software, embedded systems, and accessible design."><link rel="stylesheet" href="style.css"></head>
 <body>
-
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <a class="nav__logo" href="#top">~/angelina</a>
-    <nav class="nav__links" aria-label="Main navigation">
-      <a href="#about">about.md</a>
-      <a href="#experience">experience.log</a>
-      <a href="#projects">projects/</a>
-      <a href="#contact">contact.sh</a>
-      <a class="nav__hidden" href="os.html" title="psst — hidden">.angelinaos</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <!-- ============ HERO / TERMINAL ============ -->
-    <section class="hero">
-      <p class="hero__eyebrow reveal"><span class="dot"></span> angelina@portfolio — session active</p>
-
-      <div class="terminal reveal" id="terminal">
-        <div class="terminal__bar">
-          <div class="terminal__traffic"><span></span><span></span><span></span></div>
-          <span class="terminal__title">guest@angelina.dev — zsh</span>
-        </div>
-        <div class="terminal__body" id="terminalBody" tabindex="-1">
-          <div id="terminalOutput"></div>
-          <div class="terminal__prompt-row">
-            <span class="terminal__prompt">guest@angelina ~ %</span>
-            <div class="terminal__input-wrap">
-              <input
-                class="terminal__input"
-                id="terminalInput"
-                type="text"
-                autocomplete="off"
-                autocapitalize="off"
-                spellcheck="false"
-                aria-label="Terminal command input"
-                placeholder="type help ⏎"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero__foot reveal">
-        <span>try <kbd>help</kbd>, <kbd>projects</kbd>, or <kbd>whoami</kbd> — real commands, not decoration</span>
-        <span>2026</span>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <p class="section__path reveal">~/angelina<span class="sep">/</span>about.md</p>
-      <h2 class="section__title reveal">About me</h2>
-
-      <div class="readme reveal">
-        <div class="readme__tab">README.md</div>
-        <div class="readme__body">
-          <div class="about-text">
-            <p>I'm a Computer Science student at <strong>The University of Texas at Austin</strong> (B.S. expected May 2029), a first-generation college student, and a <strong>Dell Scholar</strong> in the UT For Me program.</p>
-            <p>I've built ML-powered tools that summarize and analyze news sentiment, privacy-first web experiences, and data dashboards exploring mental health in the tech industry.</p>
-            <p>My interests are cybersecurity, product management, and software engineering.</p>
-
-            <div class="about-facts">
-              <div>
-                <h3>skills</h3>
-                <div class="pill-row">
-                  <span class="pill">Python</span>
-                  <span class="pill">Java</span>
-                  <span class="pill">JavaScript</span>
-                  <span class="pill">HTML &amp; CSS</span>
-                  <span class="pill">SQL</span>
-                </div>
-              </div>
-              <div>
-                <h3>tools</h3>
-                <div class="pill-row">
-                  <span class="pill">Git &amp; GitHub</span>
-                  <span class="pill">VS Code</span>
-                  <span class="pill">Tableau</span>
-                  <span class="pill">Flask</span>
-                  <span class="pill">Linux</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-visual" aria-hidden="true">
-            <div class="about-card">
-              <div class="about-card__row"><span>name</span><span>Angelina Rodriguez</span></div>
-              <div class="about-card__row"><span>role</span><span>CS Student · UT Austin</span></div>
-              <div class="about-card__row"><span>location</span><span>Austin, TX</span></div>
-              <div class="about-card__row"><span>lang</span><span>English / Español</span></div>
-              <div class="about-card__row"><span>status</span><span>open to internships</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section" id="experience">
-      <p class="section__path reveal">~/angelina<span class="sep">/</span>experience.log</p>
-      <h2 class="section__title reveal">Experience</h2>
-
-      <div class="gitlog reveal">
-        <article class="gitlog__entry">
-          <div class="gitlog__meta">
-            <span class="gitlog__hash">#a1c9e02</span>
-            <span class="gitlog__date">Jun – Jul 2026</span>
-          </div>
-          <div class="gitlog__msg">
-            <h3>Residential Advisor <span class="gitlog__org">· UT CS Academies</span></h3>
-            <p>Mentored and supervised 10 high school students in a residential CS summer program, supporting academic growth and community building — and acting as the interface between participants and program leadership.</p>
-          </div>
-        </article>
-        <article class="gitlog__entry">
-          <div class="gitlog__meta">
-            <span class="gitlog__hash">#7f3b810</span>
-            <span class="gitlog__date">Jun 2025</span>
-          </div>
-          <div class="gitlog__msg">
-            <h3>Data Science Scholar <span class="gitlog__org">· Kode With Klossy</span></h3>
-            <p>Analyzed a real-world mental health dataset with a team and built an interactive Tableau dashboard exploring mental health trends across the tech industry.</p>
-            <div class="gitlog__tags"><span>Tableau</span><span>Data Analysis</span><span>Teamwork</span></div>
-          </div>
-        </article>
-        <article class="gitlog__entry">
-          <div class="gitlog__meta">
-            <span class="gitlog__hash">#2d905c4</span>
-            <span class="gitlog__date">Jul 2024</span>
-          </div>
-          <div class="gitlog__msg">
-            <h3>Machine Learning Certification <span class="gitlog__org">· Girls Who Code</span></h3>
-            <p>Applied SQL and Python to clean and analyze real-world datasets; built ML models and data visualizations as part of a structured AI curriculum.</p>
-            <div class="gitlog__tags"><span>Python</span><span>SQL</span><span>Machine Learning</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="projects">
-      <p class="section__path reveal">~/angelina<span class="sep">/</span>projects/</p>
-      <h2 class="section__title reveal">Projects</h2>
-      <p class="section__sub reveal">
-        <span class="live-dot"></span> Live from
-        <a href="https://github.com/angelinardz" target="_blank" rel="noopener">github.com/angelinardz</a>
-      </p>
-
-      <div class="explorer reveal">
-        <aside class="explorer__tree" id="projectsTree">
-          <div class="explorer__tree-label">explorer</div>
-          <noscript><p style="padding:0 0.6rem;font-size:0.8rem;">Enable JavaScript to browse projects, or visit
-            <a href="https://github.com/angelinardz">github.com/angelinardz</a>.</p></noscript>
-        </aside>
-        <div class="explorer__panel" id="projectsPanel">
-          <p class="panel-project__empty">Loading projects…</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="section section--contact" id="contact">
-      <p class="section__path reveal">~/angelina<span class="sep">/</span>contact.sh</p>
-      <h2 class="section__title reveal">Contact</h2>
-      <p class="contact__big reveal">Open to internships, research,<br />and collaboration.</p>
-
-      <div class="contact__code reveal"><span class="c"># reach out</span><br /><span class="k">echo</span> <span class="s">$EMAIL</span><br />angelinardz06@gmail.com</div><br />
-
-      <a class="btn reveal" href="mailto:angelinardz06@gmail.com">send an email →</a>
-      <div class="contact__links reveal">
-        <a href="https://github.com/angelinardz" target="_blank" rel="noopener">GitHub</a>
-        <span>·</span>
-        <a href="https://www.linkedin.com/in/angelinamrodriguez" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>Designed &amp; built by Angelina Rodriguez · Austin, TX · 2026 · psst, try the <a href="os.html">hidden desktop</a></p>
-  </footer>
-
-  <div class="toast" id="konamiToast"></div>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 7q0-3 3-3h5l3 3h7q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z M2 10h20"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6Q4 2 4 4v16q0 2 2 2h12q2 0 2-2V8l-6-6v6h6M8 12h8m-8 4h6"/></symbol>
+<symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0"/></symbol>
+</svg>
+<div class="cover" id="home"><header class="wrap"><a href="#home" class="logo" aria-label="Angelina Rodriguez home">ar<span>.</span></a>
+<nav><a href="#home" class="on">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<a class="btn talk" href="#contact"><svg><use href="#mail"/></svg>Let's talk</a></header>
+<main class="wrap"><div class="intro">
+<div class="status"><i></i>Open to internships</div>
+<h1>Angelina<br><em>Rodriguez</em></h1>
+<div class="role"><b>&gt;_</b> CS student @ UT Austin<span></span></div>
+<p>I build things that connect software and the physical world, from interactive globes to inbox alerts that light up my desk.</p>
+<div class="actions"><a class="btn black" href="#projects"><svg><use href="#folder"/></svg>View projects</a><a class="btn outline" href="Angelina-Rodriguez.pdf?v=5" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Résumé</a></div>
+</div>
+<div class="art"><div class="orbit"></div>
+<svg class="spark"><use href="#star"/></svg><svg class="spark two"><use href="#star"/></svg>
+<div class="code" aria-hidden="true">&lt;/&gt;</div>
+<img src="angelina.png?v=3" alt="Clay-style Angelina in a cream hoodie with a pink hair clip at her laptop">
+<div class="tag" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 2 29 14 17 17 13 29Z" fill="currentColor" stroke="white" stroke-width="2"/></svg>angelina.exe</div></div></main>
+<div class="base wrap"><div class="social"><a href="https://github.com/angelinardz" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.6.2 2.8.1 3.1.7.9 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6"/></svg></a>
+<a href="https://linkedin.com/in/angelinamrodriguez" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="1" y="1" width="22" height="22" rx="3"/><circle cx="6.5" cy="6.5" r="1.8" fill="white"/><path fill="white" d="M5 10h3v9H5zm5 0h3v1.2c2-2.8 7-2.1 7 2.5V19h-3v-5c0-2.6-4-2.5-4 .3V19h-3z"/></svg></a><a href="mailto:angelina.rodriguez@utexas.edu" aria-label="Email"><svg><use href="#mail"/></svg></a></div>
+<a class="scroll" href="#projects"><span></span>Scroll to explore</a>
+<div class="location"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12Z"/><circle cx="12" cy="10" r="3"/></svg>Austin, TX <time></time></div></div></div>
+<section id="projects" class="wrap"><h2>Selected <em>projects</em></h2>
+<div class="grid">
+<article><div class="demo globe"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90"/><ellipse cx="100" cy="100" rx="50" ry="90"/><path d="M10 100h180M100 10v180M25 50q75 35 150 0M25 150q75-35 150 0"/><circle cx="151" cy="99" r="7" fill="white"/></svg></div>
+<h3>EarthNow</h3><small>TypeScript · Cloudflare Workers · Llama 3.1</small><p>Pick a country on a 3D globe to get a briefing on its latest news.</p><details><summary>How I built it</summary><p>I used Durable Objects to keep each country’s state separate. A Worker fetches news from a REST API and passes it to Llama 3.1 for a summary.</p></details></article>
+<article><div class="demo leds"><div><i></i><i></i></div><button id="inbox">Simulate new email</button></div><h3>Pi Email Notifier</h3><small>Python · Raspberry Pi · IMAP</small><p>A pair of LEDs tells me if I have unread messages without opening my inbox.</p><details><summary>How I built it</summary><p>I wired the LEDs to GPIO pins 18 and 23. A Python script checks unread counts over IMAP and controls the lights with gpiozero. I ran it on Linux and worked remotely over SSH.</p></details></article>
+<article><div class="demo list"><div><strong>Grocery list <output>1/3</output></strong><label><input type="checkbox" checked><span>Avocados</span></label><label><input type="checkbox"><span>Tortillas</span></label><label><input type="checkbox"><span>Limes</span></label></div></div>
+<h3>ListIt</h3><small>Supabase · PostgreSQL · Vercel</small><p>A recipe planner and shared grocery list that updates across devices as you shop.</p><details><summary>How I built it</summary><p>I connected Supabase Auth to a PostgreSQL backend and subscribed to database changes so quantity edits and checked items sync in real time.</p></details></article></div></section>
+<section class="wrap" id="experience"><h2>Experience</h2>
+<div class="job"><small>Nov 2026</small><div><h3>Kode With Klossy × Pinterest</h3>Prototype Studio Participant</div><p>I prototyped narrated AI image descriptions, customizable themes, and a Calm Mode to reduce sensory overload.</p></div>
+<div class="job"><small>Jun – Aug 2026</small><div><h3>UT Austin CS Summer Academy</h3>Residential Advisor</div><p>I mentored 10 high school students as they learned C++, built circuits on breadboards, and explored robotics.</p></div>
+<div class="job"><small>Jun 2025</small><div><h3>Kode With Klossy</h3>Data Science Scholar</div><p>I analyzed workplace mental health data and helped build a Tableau dashboard about how people in tech seek support.</p></div></section>
+<section class="wrap" id="about"><h2>About <em>me</em></h2><div><p>I’m Angelina, a computer science student at The University of Texas at Austin. I’m interested in cybersecurity, accessible design, and building tools that feel simple to use.</p><p>I speak English and Spanish and expect to graduate in May 2029.</p><h3>My toolkit</h3><p class="tools">Python · Java · TypeScript · SQL · HTML · CSS · Git · Linux · Supabase · Cloudflare Workers</p></div></section>
+<footer id="contact"><div class="wrap"><h2>Let’s <em>talk</em></h2><a href="mailto:angelina.rodriguez@utexas.edu">angelina.rodriguez@utexas.edu</a><a href="#home">Back to top</a></div></footer>
+<script src="app.js"></script></body></html>
