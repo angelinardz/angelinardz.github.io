@@ -22,3 +22,13 @@ themeButton.addEventListener('click', () => {
   syncTheme();
   try { localStorage.setItem('portfolio-theme', root.dataset.theme) } catch {}
 });
+
+const campus = document.querySelector('.campus');
+function syncTower(){
+  const night = document.documentElement.dataset.theme === 'night';
+  campus.querySelector('.switch-label').textContent = night ? 'Bring back daylight' : 'Light up the Tower';
+  campus.setAttribute('aria-label', night ? 'Bring back daylight and switch to day mode' : 'Light up the Tower and switch to night mode');
+}
+campus.addEventListener('click', () => themeButton.click());
+themeButton.addEventListener('click', syncTower);
+syncTower();
