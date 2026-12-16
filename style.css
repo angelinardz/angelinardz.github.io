@@ -33,13 +33,9 @@ section.wrap,footer{padding-block:clamp(65px,8vw,120px);border-bottom:1px solid 
  0%,11%,24%,34%,47%,59%,70%,100%{transform:rotate(0)}
  6%,18%,29%,41%,54%,65%{transform:rotate(7deg)}
 }
-#education{display:flex;align-items:center;justify-content:space-between;gap:32px}
 #education h2{margin-bottom:36px}
 #education h3{font-size:clamp(24px,3vw,40px);margin-bottom:0}
 #education p{font-size:19px;margin:8px 0 16px}
-#hook{flex:none;display:grid;place-items:center;background:none;color:#ab4707;font:italic 32px Georgia,serif;margin-right:7%;padding:0}
-#hook svg{width:clamp(154px,17vw,230px);height:auto;transform-origin:50% 90%;animation:wave 4s infinite;filter:drop-shadow(0 10px 9px #a940081c)}
-@keyframes wave{0%,55%,100%{transform:rotate(-6deg)}65%,85%{transform:rotate(9deg)}75%,95%{transform:rotate(-9deg)}}
 [data-theme=night]{color-scheme:dark;--ink:#f3f4ff;--blue:#93abff;--line:#383d53;background:#10121c}
 [data-theme=night] .cover{background:radial-gradient(#a9bbff24 .8px,transparent 1px) 0 0/21px 21px,radial-gradient(ellipse at 76% 52%,#212b53,transparent 51%),#10121c}
 [data-theme=night] nav{background:#1c2031;border-color:var(--line)}
@@ -48,14 +44,12 @@ section.wrap,footer{padding-block:clamp(65px,8vw,120px);border-bottom:1px solid 
 [data-theme=night] :is(nav a:hover,.outline:hover){background:#323d65;color:white}
 [data-theme=night] :is(p,.scroll){color:#c3c9dd}
 [data-theme=night] :is(small,.tools){color:#aabfff}
-[data-theme=night] #hook{color:#ffad73}
 [data-theme=night] .list{background:#1e413c;color:#191c2a}
 [data-theme=night] :is(.list div,.leds button){color-scheme:light;color:#191c2a}
 [data-theme=night] footer{background:#080a12}
 [data-theme=night] .social a:nth-child(2) svg{color:#9dafff}
 [data-theme=night] .social a:nth-child(2) svg [fill=white]{fill:#10121c}
 @media(max-width:900px){.controls{gap:6px}.controls .talk{padding:12px 14px}nav a{padding-inline:11px}}
-@media(max-width:760px){#education{flex-direction:column;align-items:flex-start}#hook{align-self:center;margin:0}.controls{gap:12px}header.wrap{grid-template-columns:1fr auto}nav a{padding-inline:clamp(8px,3vw,16px)}}
+@media(max-width:760px){.controls{gap:12px}header.wrap{grid-template-columns:1fr auto}nav a{padding-inline:clamp(8px,3vw,16px)}}
 @media(max-width:350px){nav a{padding-inline:6px}.role{gap:7px;font-size:16px}}
 @media (max-width:500px){.role{gap:6px}.role span{margin-left:-3px}}
-@media (prefers-reduced-motion:reduce){#hook{cursor:default}}

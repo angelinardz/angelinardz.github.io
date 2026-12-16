@@ -22,10 +22,3 @@ themeButton.addEventListener('click', () => {
   syncTheme();
   try { localStorage.setItem('portfolio-theme', root.dataset.theme) } catch {}
 });
-
-const glove = document.querySelector('#hook svg');
-document.querySelector('#hook').addEventListener('click', () => {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  glove.animate(['rotate(0deg)','rotate(-21deg)','rotate(20deg)','rotate(-15deg)','rotate(12deg)','rotate(0deg)']
-    .map(transform => ({transform})), {duration:850, easing:'ease-in-out'});
-});
